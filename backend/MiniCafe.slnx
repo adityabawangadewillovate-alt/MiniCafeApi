@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MiniCafe.API/MiniCafe.API.csproj" />
+  <Project Path="MiniCafe.Application/MiniCafe.Application.csproj" />
+  <Project Path="MiniCafe.Domain/MiniCafe.Domain.csproj" />
+  <Project Path="MiniCafe.Infrastructure/MiniCafe.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: minicafe-postgres
+    environment:
+      POSTGRES_DB: minicafe
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - minicafe_pgdata:/var/lib/postgresql/data
+
+volumes:
+  minicafe_pgdata:
