@@ -9,7 +9,7 @@ public static class DbSeeder
 {
     public static async Task SeedAsync(AppDbContext context, IPasswordHasher passwordHasher)
     {
-        await context.Database.MigrateAsync();
+        await context.Database.EnsureCreatedAsync();
 
         if (!await context.AppUsers.AnyAsync())
         {
